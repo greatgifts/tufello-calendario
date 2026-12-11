@@ -36,14 +36,13 @@ function dataUtc(s) {
   return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]));
 }
 
+// Calendario creato al primo avvio sul Gmail personale. Il nome viene rimesso a posto se cambia.
+var ID_CALENDARIO = '10a3c5a1d83a57cc45c6cc985bcbf2c6079028daf47cef5f9337684959d3851c@group.calendar.google.com';
+
 function calendario() {
-  var cal = CalendarApp.getCalendarsByName(NOME_CALENDARIO)[0];
-  if (!cal) {
-    cal = CalendarApp.createCalendar(NOME_CALENDARIO, {
-      timeZone: 'Europe/Rome', color: CalendarApp.Color.GREEN,
-      summary: "Partite dell'U.S. Tufello (Open M e Oratorio Cup) dal sito ufficiale CSI Roma"
-    });
-  }
+  var cal = CalendarApp.getCalendarById(ID_CALENDARIO);
+  if (!cal) throw new Error('Calendario non trovato: ' + ID_CALENDARIO);
+  if (cal.getName() !== NOME_CALENDARIO) cal.setName(NOME_CALENDARIO);
   return cal;
 }
 

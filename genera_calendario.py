@@ -42,7 +42,13 @@ RE_PUNTI = re.compile(r'js-gg-pt[^>]*>(.*?)</div>', re.S)
 
 
 def scarica(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    # Intestazioni da browser: accesso automatico autorizzato dal CSI Roma (dicembre 2026)
+    req = urllib.request.Request(url, headers={
+        "User-Agent": USER_AGENT,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
+        "Referer": "https://live.centrosportivoitaliano.it/",
+    })
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", errors="replace")
 

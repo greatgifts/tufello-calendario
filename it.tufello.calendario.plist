@@ -5,8 +5,8 @@
   <key>Label</key><string>it.tufello.calendario</string>
   <key>ProgramArguments</key>
   <array><string>/Users/alessandrograndoni/Tufello-calendario/aggiorna.sh</string></array>
-  <key>StartInterval</key><integer>21600</integer>
-  <key>RunAtLoad</key><true/>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
   <key>StandardOutPath</key><string>/Users/alessandrograndoni/Library/Logs/tufello-calendario.log</string>
   <key>StandardErrorPath</key><string>/Users/alessandrograndoni/Library/Logs/tufello-calendario.log</string>
 </dict>

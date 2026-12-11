@@ -1,6 +1,6 @@
 # ⚽ Calendario partite U.S. Tufello
 
-Tutte le partite del Tufello (campionato CSI Open M e Oratorio Cup), prese dal sito ufficiale del CSI Roma e aggiornate ogni 6 ore dal Mac di Alessandro (quando è acceso). Uso personale. Se una partita viene spostata, cambia anche nel tuo calendario.
+Tutte le partite del Tufello (campionato CSI Open M e Oratorio Cup), prese dal sito ufficiale del CSI Roma e aggiornate una volta al giorno dal Mac di Alessandro. Uso personale. Se una partita viene spostata, cambia anche nel tuo calendario.
 
 Link del calendario: https://greatgifts.github.io/tufello-calendario/tufello.ics
 

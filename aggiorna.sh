@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Rigenera il calendario dal sito CSI e lo pubblica se qualcosa e' cambiato.
-# Lanciato da launchd ogni 6 ore (vedi it.tufello.calendario.plist).
+# Lanciato da launchd una volta al giorno (vedi it.tufello.calendario.plist).
 set -e
 cd "$(dirname "$0")"
 export PATH=/opt/homebrew/bin:/usr/bin:/bin

@@ -1,0 +1,515 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tufello//Calendario partite CSI//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:⚽ U.S. Tufello
+X-WR-CALDESC:Partite dell'U.S. Tufello (Open M e Oratorio Cup)\, aggiornat
+ e dal sito ufficiale CSI Roma
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:tufello-CAC133@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261027T200000Z
+DTEND:20261027T210000Z
+SUMMARY:⚽ Polisportiva Millesimo vs Tufello (1-3) · Open M
+LOCATION:Palmarola Club Via Del Fosso di Santo Spirito 76 - 00135 ROMA RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC133/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC13
+ 3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC150@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261102T200000Z
+DTEND:20261102T210000Z
+SUMMARY:⚽ Tufello vs Accademia S.S. Lazio C.5 B (1-3) · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC150/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC15
+ 0/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC153@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261106T200000Z
+DTEND:20261106T210000Z
+SUMMARY:⚽ Integra Sport 2013 vs Tufello (10-3) · Open M
+LOCATION:CIRCOLO SPORTIVO TAHON DE RAVEL LUNGOTEVERE G.A. TAHON DE RAVEL 3
+  - 00194 ROMA RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC153/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC15
+ 3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC167@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261116T200000Z
+DTEND:20261116T210000Z
+SUMMARY:⚽ Tufello vs Atletico Villalba Futsal (4-4) · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC167/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC16
+ 7/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA02@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261119T200000Z
+DTEND:20261119T210000Z
+SUMMARY:⚽ Tufello vs Gesu' Bambino A Sacco Pastore (2-3) · Oratorio Cup
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA02/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA02
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA07@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261203T200000Z
+DTEND:20261203T210000Z
+SUMMARY:⚽ Tufello vs Bonaria Senior (4-2) · Oratorio Cup
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA07/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA07
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC184@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261207T200000Z
+DTEND:20261207T210000Z
+SUMMARY:⚽ Tufello vs Primavalle (3-2) · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC184/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC18
+ 4/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC201@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261214T200000Z
+DTEND:20261214T210000Z
+SUMMARY:⚽ Tufello vs Gorilla Apssd - Ets · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC201/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC20
+ 1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA13@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261217T200000Z
+DTEND:20261217T210000Z
+SUMMARY:⚽ Padre Antonio Gentilin vs Tufello · Oratorio Cup
+LOCATION:CAMPO SPORTIVO Via Della LUCCHINA 78 - 00135 ROMA RM
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA13/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA13
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC210@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20261218T193000Z
+DTEND:20261218T203000Z
+SUMMARY:⚽ Italian Kick Off Gir A vs Tufello · Open M
+LOCATION:Italian Kick Off Via Emanuele Ciaceri 37 - 00156 Roma Rm
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC210/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC21
+ 0/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC218@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270111T200000Z
+DTEND:20270111T210000Z
+SUMMARY:⚽ Tufello vs La Botte Calcio A 5 · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC218/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC21
+ 8/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA17@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270114T200000Z
+DTEND:20270114T210000Z
+SUMMARY:⚽ Tufello vs Or. S. Giuseppe al Trionfale · Oratorio Cup
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA17/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA17
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC229@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270118T194500Z
+DTEND:20270118T204500Z
+SUMMARY:⚽ Oratorio San Giuseppe al Trionfale Aps vs Tufello · Open M
+LOCATION:Oratorio San Giuseppe al Trionfale Via Giovanni Bovio 26 - 00195 
+ Roma Rm
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC229/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC22
+ 9/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA20@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:⚽ Or. Fregene vs Tufello · Oratorio Cup
+LOCATION:Parrocchia S. Giorgio Viale di Castel San Giorgio\, 302 - 00050 F
+ iumicino RM
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA20/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA20
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC235@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270125T200000Z
+DTEND:20270125T210000Z
+SUMMARY:⚽ Tufello vs F.C. Santa Felicita · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC235/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC23
+ 5/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA06@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270127T200000Z
+DTEND:20270127T210000Z
+SUMMARY:⚽ Gruppo Sportivo Sant'Achille Martire vs Tufello · Oratorio Cu
+ p
+LOCATION:Parrocchia Achille Martire Via Gaspara Stampa 66 - 00137 ROMA RM
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA06/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA06
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC248@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270129T194500Z
+DTEND:20270129T204500Z
+SUMMARY:⚽ Parrocchia Ss. Trinita' A Villa Chigi vs Tufello · Open M
+LOCATION:Oratorio San Gaspare Bertoni Via Filippo Marchetti \, 36 - 00199 
+ Roma RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC248/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC24
+ 8/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC172@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270202T200000Z
+DTEND:20270202T210000Z
+SUMMARY:⚽ Don Bosco Testaccio vs Tufello · Open M
+LOCATION:Roby Junior Oratorio Don Bosco Testaccio Via Giovanni Battista Bo
+ doni 57 - 00153 ROMA RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC172/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC17
+ 2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA23@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270204T203000Z
+DTEND:20270204T213000Z
+SUMMARY:⚽ Gesu' Bambino A Sacco Pastore vs Tufello · Oratorio Cup
+LOCATION:ASD Italian Kick Off Via Goffredo Ciaralli 9 - 00156 Roma RM
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA23/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA23
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC252@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270208T200000Z
+DTEND:20270208T210000Z
+SUMMARY:⚽ Tufello vs Sant'Atanasio Verde · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC252/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC25
+ 2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA25@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270211T200000Z
+DTEND:20270211T210000Z
+SUMMARY:⚽ Tufello vs Gruppo Sportivo Sant'Achille Martire · Oratorio Cu
+ p
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA25/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA25
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC267@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270213T180000Z
+DTEND:20270213T190000Z
+SUMMARY:⚽ Santa Gemma A.S.D. vs Tufello · Open M
+LOCATION:Campo MATTEO MICCOLI PIAZZA CASTELLO DI PORCARECCIA 33 - 00166 RO
+ MA RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC267/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC26
+ 7/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC191@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270215T193000Z
+DTEND:20270215T203000Z
+SUMMARY:⚽ Santa Severa Pyrgi vs Tufello · Open M
+LOCATION:Pyrgi Sporting Club Lungomare Pyrgi - 00058 Santa Severa RM
+DESCRIPTION:Open M. In trasferta.\nScheda ufficiale CSI: https://live.cent
+ rosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC191/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC19
+ 1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA28@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270215T200000Z
+DTEND:20270215T210000Z
+SUMMARY:⚽ Bonaria Senior vs Tufello · Oratorio Cup
+LOCATION:Parrocchia di Nostra Signora di Bonaria Via Nostra Signora di Bon
+ aria 31 - 00121 ROMA RM
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA28/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA28
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC269@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270222T200000Z
+DTEND:20270222T210000Z
+SUMMARY:⚽ Tufello vs Spes Pietrara A · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC269/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC26
+ 9/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-CAC277@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270301T200000Z
+DTEND:20270301T210000Z
+SUMMARY:⚽ Tufello vs Sporting Club Cairate · Open M
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Open M. In casa.\nScheda ufficiale CSI: https://live.centrospo
+ rtivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC277/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/PCAC27
+ 7/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA35@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270304T200000Z
+DTEND:20270304T210000Z
+SUMMARY:⚽ Tufello vs Padre Antonio Gentilin · Oratorio Cup
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA35/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA35
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA37@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270315T194500Z
+DTEND:20270315T204500Z
+SUMMARY:⚽ Or. S. Giuseppe al Trionfale vs Tufello · Oratorio Cup
+LOCATION:Oratorio San Giuseppe al Trionfale Via Giovanni Bovio 26 - 00195 
+ Roma Rm
+DESCRIPTION:Oratorio Cup. In trasferta.\nScheda ufficiale CSI: https://liv
+ e.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA37/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA37
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tufello-OPA41@csi-roma
+DTSTAMP:20261211T115048Z
+DTSTART:20270401T190000Z
+DTEND:20270401T200000Z
+SUMMARY:⚽ Tufello vs Or. Fregene · Oratorio Cup
+LOCATION:Campo Sportivo Tufello Via Monte Resegone SNC - 00139 ROMA RM
+DESCRIPTION:Oratorio Cup. In casa.\nScheda ufficiale CSI: https://live.cen
+ trosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA41/
+URL:https://live.centrosportivoitaliano.it/26/Calcio-a-5/Lazio/Roma/POPA41
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partita Tufello
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

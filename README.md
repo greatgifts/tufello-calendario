@@ -2,7 +2,7 @@
 
 Tutte le partite del Tufello (campionato CSI Open M e Oratorio Cup), prese dal sito ufficiale del CSI Roma e aggiornate da sole ogni 6 ore. Se una partita viene spostata, cambia anche nel tuo calendario.
 
-Link del calendario: LINK_CALENDARIO
+Link del calendario: https://greatgifts.github.io/tufello-calendario/tufello.ics
 
 ## Come iscriversi
 
